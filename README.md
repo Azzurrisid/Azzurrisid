@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://images-assets.nasa.gov/image/NHQ202604010001/NHQ202604010001~medium.jpg" alt="Artemis II Moon mission banner" width="900" />
+    <img src="https://science.nasa.gov/wp-content/uploads/2023/09/apollo8-earthrise-1968.jpg?downloadable=1" alt="Apollo 8 Earthrise banner" width="900" />
 
 *Artemis II imagery courtesy NASA.*
 
