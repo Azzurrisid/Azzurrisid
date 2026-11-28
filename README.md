@@ -2,9 +2,9 @@
 
 <div align="center">
 
-    <img src="https://science.nasa.gov/wp-content/uploads/2023/09/apollo8-earthrise-1968.jpg?downloadable=1" alt="Apollo 8 Earthrise banner" width="900" />
+<img src="https://science.nasa.gov/wp-content/uploads/2023/09/apollo8-earthrise-1968.jpg?downloadable=1" alt="Apollo 8 Earthrise banner" width="900" />
 
-*Artemis II imagery courtesy NASA.*
+*Earthrise imagery courtesy NASA.*
 
 # AZZURRITECH <br /> MISSION CONSOLE
 
@@ -12,7 +12,7 @@
 
 `SYSTEM ONLINE` &nbsp; ◆ &nbsp; `AI` &nbsp; `CLOUD` &nbsp; `ERP` &nbsp; `AUTOMATION` &nbsp; `GLOBAL GTM`
 
-[🌐 AzzurriTech](https://www.azzurritech.com) &nbsp;·&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/tanvir-yaqub-58839a82) &nbsp;·&nbsp; [👨‍🚀 GitHub](https://github.com/Azzurrisid) &nbsp;·&nbsp; [🏢 AzzurriTech GitHub](https://github.com/Azzurritech)
+[🌐 AzzurriTech](https://www.azzurritech.com) &nbsp;·&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/tanvir-yaqub-58839a82) &nbsp;·&nbsp; [👨‍🚀 GitHub](https://github.com/Azzurrisid)
 
 📍 London, United Kingdom
 
