@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://cdn.pixabay.com/animation/2022/08/09/06/36/06-36-57-16_512.gif" alt="Starship travelling through space" width="420" />
+<img src="https://images-assets.nasa.gov/image/NHQ202604010001/NHQ202604010001~medium.jpg" alt="Artemis II Moon mission banner" width="900" />
 
-*Space-themed artwork: [Pixabay](https://pixabay.com/gifs/star-trek-enterprise-light-speed-15196/)*
+*Artemis II imagery courtesy NASA.*
 
 # AZZURRITECH <br /> MISSION CONSOLE
 
