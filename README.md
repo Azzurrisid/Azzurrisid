@@ -1,31 +1,37 @@
 <div align="center">
 
-# 🎮 AZZURRITECH // PLAYER ONE
+# TANVIR YAQUB
 
-### Technology, Digital Transformation & Gaming
+### Technology Executive · Digital Transformation · Global Growth
+
+**Building the next chapter of enterprise technology.**
+
+[Website](https://www.azzurritech.com) · [LinkedIn](https://www.linkedin.com/in/tanvir-yaqub-58839a82) · [GitHub](https://github.com/Azzurritech)
 
 </div>
 
-## About
+---
 
-Technology and digital transformation executive focused on AI, cloud, ERP, automation, and global growth.
+## Executive Profile
 
-- 🎯 Strategy and transformation leadership
-- 🤖 AI and intelligent automation
-- ☁️ Cloud and enterprise platforms
-- 🕹️ Gaming, technology, and digital culture
+Technology and digital transformation executive working at the intersection of **business strategy, emerging technology, and execution**. Focused on helping organizations modernize, scale, and turn complex technology priorities into meaningful business outcomes.
 
-## Mission Board
+## Areas of Focus
 
-| Objective | Status |
-|---|---|
-| AI & Automation | Exploring |
-| Cloud & Data | Active |
-| ERP Modernisation | Active |
-| Global GTM | Expanding |
+| STRATEGY | TECHNOLOGY | SCALE |
+|:--|:--|:--|
+| Digital transformation | Artificial intelligence & automation | Global go-to-market |
+| Enterprise strategy | Cloud & data platforms | Growth enablement |
+| ERP modernization | Enterprise systems | Operating-model evolution |
 
-## Connect
+## Current Perspective
 
-- [AzzurriTech](https://www.azzurritech.com)
-- [LinkedIn](https://www.linkedin.com/in/tanvir-yaqub-58839a82)
-- [GitHub](https://github.com/Azzurritech)
+The strongest transformation programs connect clear business priorities with practical technology choices—and keep people, execution, and measurable outcomes at the center.
+
+---
+
+<div align="center">
+
+*Strategy with purpose. Technology with impact.*
+
+</div>
