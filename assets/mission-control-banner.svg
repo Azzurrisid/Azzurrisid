@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">AzzurriTech Mission Console</title>
+  <desc id="desc">Dark executive technology banner with a subtle mission-control grid and blue-green accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#101d30"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39d0c3"/>
+      <stop offset="1" stop-color="#4ea1ff"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#9bb8d1" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <rect x="64" y="58" width="6" height="204" rx="3" fill="url(#accent)"/>
+  <circle cx="1080" cy="160" r="92" fill="none" stroke="#4ea1ff" stroke-opacity=".18" stroke-width="1.5"/>
+  <circle cx="1080" cy="160" r="62" fill="none" stroke="#39d0c3" stroke-opacity=".28" stroke-width="1.5"/>
+  <circle cx="1080" cy="160" r="8" fill="#39d0c3"/>
+  <path d="M988 160h184M1080 68v184" stroke="#9bb8d1" stroke-opacity=".16" stroke-width="1"/>
+  <text x="96" y="112" fill="#91a8c0" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="4">AZZURRITECH  /  EXECUTIVE BRIEFING</text>
+  <text x="96" y="178" fill="#f3f7fb" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" letter-spacing="1">MISSION CONSOLE</text>
+  <text x="98" y="220" fill="#b5c5d6" font-family="Arial,Helvetica,sans-serif" font-size="19">Technology strategy · AI · Cloud · ERP · Global growth</text>
+  <rect x="96" y="250" width="274" height="3" rx="1.5" fill="url(#accent)"/>
+</svg>
