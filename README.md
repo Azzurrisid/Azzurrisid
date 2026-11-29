@@ -1,37 +1,71 @@
-<div align="center">
+# Tanvir Yaqub
 
-# TANVIR YAQUB
+**Technology & Digital Transformation Executive**  
+London, United Kingdom
 
-### Technology Executive · Digital Transformation · Global Growth
-
-**Building the next chapter of enterprise technology.**
-
-[Website](https://www.azzurritech.com) · [LinkedIn](https://www.linkedin.com/in/tanvir-yaqub-58839a82) · [GitHub](https://github.com/Azzurritech)
-
-</div>
-
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanvir-yaqub-58839a82)
+[![Website](https://img.shields.io/badge/Azzurri_Tech-Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.azzurritech.com)
 
 ## Executive Profile
 
-Technology and digital transformation executive working at the intersection of **business strategy, emerging technology, and execution**. Focused on helping organizations modernize, scale, and turn complex technology priorities into meaningful business outcomes.
+Technology executive with 15+ years of experience leading digital innovation, business growth, and enterprise transformation. I apply AI, cloud, data, automation, and ERP capabilities to improve operational performance, accelerate execution, and create sustainable business value.
 
-## Areas of Focus
+My work focuses on global strategy, technology leadership, and the design of future-ready organisations. Open to C-suite opportunities and strategic partnerships worldwide.
 
-| STRATEGY | TECHNOLOGY | SCALE |
-|:--|:--|:--|
-| Digital transformation | Artificial intelligence & automation | Global go-to-market |
-| Enterprise strategy | Cloud & data platforms | Growth enablement |
-| ERP modernization | Enterprise systems | Operating-model evolution |
+## Strategic Expertise
 
-## Current Perspective
+- AI and business automation
+- ERP business process automation
+- Digital globalization and international expansion
+- Digital and go-to-market strategy
+- Cloud and data transformation
+- Enterprise technology leadership
+- IT consulting and transformation advisory
 
-The strongest transformation programs connect clear business priorities with practical technology choices—and keep people, execution, and measurable outcomes at the center.
+## Core Focus
+
+| Area | Executive Value |
+|---|---|
+| AI & Automation | Improve decisions, productivity, and operational efficiency |
+| ERP Transformation | Modernise processes across complex enterprise environments |
+| Cloud & Data | Establish scalable platforms and trusted decision intelligence |
+| Digital Strategy | Convert technology investment into measurable growth |
+| Global Expansion | Align markets, products, operations, and localisation |
+| Technology Leadership | Build resilient organisations and high-performing teams |
+
+## Technology Portfolio
+
+- Artificial intelligence and intelligent automation
+- ERP process optimisation
+- Cloud platforms and enterprise architecture
+- Data strategy and analytics
+- Digital business transformation
+- Global go-to-market strategy
+
+## Selected Initiatives
+
+### [Azzurri GTM](https://github.com/Azzurrisid/Azzurri-GTM)
+
+Digital globalization and go-to-market initiatives supporting international growth, market strategy, and technology-led expansion.
+
+### [Azzurri Tech](https://www.azzurritech.com)
+
+Technology and digital transformation advisory for organisations pursuing innovation, modernisation, and scalable growth.
+
+## Professional Interests
+
+- C-suite technology leadership
+- AI and automation transformation
+- ERP modernisation
+- Digital globalization
+- Global technology strategy
+- Strategic partnerships
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/tanvir-yaqub-58839a82)
+- [Azzurri Tech](https://www.azzurritech.com)
 
 ---
 
-<div align="center">
-
-*Strategy with purpose. Technology with impact.*
-
-</div>
+**Building intelligent, scalable, and globally connected organisations.**
