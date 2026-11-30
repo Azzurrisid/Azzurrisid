@@ -1,7 +1,7 @@
 <!-- Azzurri Physical AI — Executive Technology Profile -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Tanvir%20Yaqub&fontSize=52&fontAlignY=36&desc=Physical%20AI%20%7C%20Robotics%20%7C%20Digital%20Transformation&fontColor=FFFFFF&color=0:0B1F33,50:FF7A00,100:20C997" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Tanvir%20Yaqub&fontSize=52&fontAlignY=36&desc=Physical%20AI%20%7C%20Robotics%20%7C%20Digital%20Transformation&fontColor=FFFFFF&color=0:0F172A,55:1E3A5F,100:334155" width="100%" />
 </p>
 
 <p align="center">
@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tanvir-yaqub-58839a82"><img src="https://img.shields.io/badge/LinkedIn-38BDF8?style=for-the-badge&logo=linkedin&logoColor=0B1F33" /></a>
-  <a href="https://www.azzurritech.com"><img src="https://img.shields.io/badge/Azzurri_Tech-FF7A00?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" /></a>
-  <a href="https://github.com/Azzurrisid"><img src="https://img.shields.io/badge/GitHub-20C997?style=for-the-badge&logo=github&logoColor=0B1F33" /></a>
+  <a href="https://www.linkedin.com/in/tanvir-yaqub-58839a82"><img src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" /></a>
+  <a href="https://www.azzurritech.com"><img src="https://img.shields.io/badge/Azzurri_Tech-334155?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" /></a>
+  <a href="https://github.com/Azzurrisid"><img src="https://img.shields.io/badge/GitHub-475569?style=for-the-badge&logo=github&logoColor=FFFFFF" /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&pause=1200&color=FF7A00&center=true&vCenter=true&width=780&lines=Physical+AI+%26+Robotics;Computer+Vision+%26+Embodied+AI;Edge+AI+%26+Autonomous+Navigation;Digital+Twins+%26+AI+Prototyping" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&pause=1200&color=1E3A5F&center=true&vCenter=true&width=780&lines=Physical+AI+%26+Robotics;Computer+Vision+%26+Embodied+AI;Edge+AI+%26+Autonomous+Navigation;Digital+Twins+%26+AI+Prototyping" />
 </p>
 
 ---
@@ -98,14 +98,14 @@ Rapid experimentation, proof-of-concept development, technical validation, and s
 ## Technology &amp; Transformation
 
 <p>
-  <img src="https://img.shields.io/badge/Physical_AI-FF7A00?style=for-the-badge&logo=robotframework&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Computer_Vision-38BDF8?style=for-the-badge&logo=opencv&logoColor=0B1F33" />
-  <img src="https://img.shields.io/badge/Embodied_AI-20C997?style=for-the-badge&logo=openai&logoColor=0B1F33" />
-  <img src="https://img.shields.io/badge/Edge_AI-FFB703?style=for-the-badge&logo=nvidia&logoColor=0B1F33" />
-  <img src="https://img.shields.io/badge/Robotics-0EA5E9?style=for-the-badge&logo=ros&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Digital_Twins-14B8A6?style=for-the-badge&logo=godotengine&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/AI_Automation-FF7A00?style=for-the-badge&logo=autodesk&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Cloud_%26_Data-38BDF8?style=for-the-badge&logo=databricks&logoColor=0B1F33" />
+  <img src="https://img.shields.io/badge/Physical_AI-1E3A5F?style=for-the-badge&logo=robotframework&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Computer_Vision-334155?style=for-the-badge&logo=opencv&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Embodied_AI-475569?style=for-the-badge&logo=openai&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Edge_AI-64748B?style=for-the-badge&logo=nvidia&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Robotics-1E293B?style=for-the-badge&logo=ros&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Digital_Twins-526777?style=for-the-badge&logo=godotengine&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/AI_Automation-5B7186?style=for-the-badge&logo=autodesk&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Cloud_%26_Data-94A3B8?style=for-the-badge&logo=databricks&logoColor=0F172A" />
 </p>
 
 ```text
@@ -156,12 +156,12 @@ Strategic technology and digital transformation advisory for organisations pursu
 ## Let’s Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tanvir-yaqub-58839a82"><img src="https://img.shields.io/badge/Discuss_a_Physical_AI_Project-FF7A00?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" /></a>
-  <a href="https://www.azzurritech.com"><img src="https://img.shields.io/badge/Visit_Azzurri_Tech-20C997?style=for-the-badge&logo=googlechrome&logoColor=0B1F33" /></a>
+  <a href="https://www.linkedin.com/in/tanvir-yaqub-58839a82"><img src="https://img.shields.io/badge/Discuss_a_Physical_AI_Project-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" /></a>
+  <a href="https://www.azzurritech.com"><img src="https://img.shields.io/badge/Visit_Azzurri_Tech-334155?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0B1F33,35:FF7A00,70:20C997,100:38BDF8" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0F172A,50:1E3A5F,100:334155" width="100%" />
 </p>
 
 <p align="center"><b>Building intelligent systems that bridge AI with the physical world.</b></p>
